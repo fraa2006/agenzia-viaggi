@@ -1,0 +1,103 @@
+.testo-blu {
+    color: #004d99; 
+}
+.testo-arancio {
+    color: #ff9900; 
+}
+.bg-blu-scuro {
+    background-color: #004d99 !important;
+}
+.testo-grigio {
+    color: #6c757d;
+}
+.testo-piccolo {
+    font-size: 0.9rem;
+}
+.grassetto {
+    font-weight: bold;
+}
+.testo-centrale {
+    text-align: center;
+}
+.corsivo {
+    font-style: italic;
+}
+.testo-minuscolo {
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+.contenitore-principale {
+    max-width: 1200px;
+}
+
+.immagine-card {
+    height: 180px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.immagine-card-piccola {
+    height: 120px;
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+
+.immagine-ultima-minuto {
+    height: 200px;
+    object-fit: cover;
+    filter: brightness(0.7);
+    transition: filter 0.3s, transform 0.3s;
+}
+
+.sfondo-scuro-trasparente {
+    background-color: rgba(0, 0, 0, 0.4);
+    top: auto;
+    bottom: 0;
+    padding: 0.5rem;
+}
+
+.immagine-giorno {
+    max-height: 350px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.avatar-cliente {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+.ombra-leggera {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075) !important;
+    transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.ombra-leggera:hover {
+    box-shadow: 0 0.5rem 1rem rgba(0, 77, 153, 0.15) !important;
+    transform: translateY(-3px);
+}
+
+.ombra-forte {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+.card-ultima-minuto {
+    overflow: hidden;
+    border: none;
+}
+
+.card-ultima-minuto:hover .immagine-ultima-minuto {
+    filter: brightness(0.9);
+    transform: scale(1.05);
+}
+
+.sezione-footer {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
